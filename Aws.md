@@ -1,0 +1,6 @@
+AWS is used for hosting this web service. AWS has a free tier and given the low traffic of the application, this free tier should never actually be exceeded. A handful of AWS services are used. Below are a list of them and a brief overview of how they are used.
+
+## Lambda
+AWS Lambda is a serverless compute service that allows for code to be run on demand instead of always having a container running (like ECS for example). This is ideal for an app like this with low traffic as you will only be billed for how actual requests instead of idly waiting. 
+
+This on demand feature comes at a price though through "cold starts" as there is an increase in latency when a request comes in that initializes a new lambda instance. To mitigate this, this webservice utilizes cloudwatch (see below) to have a fake request hit the endpoint once every five minutes, twice. It is done twice to ensure that two containers are always up and running. This is a very effective solution to dealing with cold starts, even though it is a little undesirable to waste requests. Still, the cold start requests only add up to about 1% of the free requests allowed by Lambda.
