@@ -1,0 +1,8 @@
+As the name implies, this service allows for Apis to be created. In the case of this service, the REST protocol was used (the other one offered is HTTP which at the time of creating this was still relatively new). When using the REST Api Gateway, one must create a resource and then assign a method to it. The method then can point to a specific integration. In this case, it points to the a lambda function [(see here)](https://github.com/joshrap67/LiteWeight_WebService/wiki/Lambda). These resources and methods are almost like in a sandbox - to commit them to an API you must deploy them to a stage. In this service, there are two stages: dev and prod.
+
+Only one resource/method is used: a proxy route. This is a greedy route that will match all routes appended to the generated invoke url of the given stage. It is the responsibility of the lambda code to actually parse out the route and then compute accordingly. This has two added benefits:
+
+1. This makes it a lot easier to add new routes as API gateway need not be altered.
+2. By using the proxy integration custom status codes can be returned by the lambda code itself instead of having to map specific regexes to HTTP status codes (which is how you return custom error codes like 400s without a proxy integration).
+
+API Gateway also allows for authorization of tokens from a Cognito user pool. This is done by creating an authorizer of a given user pool and then attaching it to a resource (in the "Method Request" section). Again this is very nice as the developer need not worry about having middleware to verify tokens. Any request that is handled by the lambda is guaranteed to have a valid token issued by the requisite user pool.
