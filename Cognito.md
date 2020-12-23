@@ -1,0 +1,8 @@
+Cognito allows for simple sign in and sign up capabilities. This web service uses a single user pool with a single client (LiteWeight on Android). Users are able to sign in with their email and are required to have a password that matches certain constraints. The users have to confirm their emails when they sign up in order for them to be able to sign in with their email. The front end utilizes several [API calls](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/Welcome.html) to cognito in order to integrate with it.
+
+I made the refresh tokens last a very long time which might be a security violation, but I did this since Cognito doesn't allow [rotating refresh tokens](https://auth0.com/docs/tokens/refresh-tokens/refresh-token-rotation) and I don't want the user to have to sign in every 30 days.
+
+Cognito is used by the front end by consuming the Id tokens that are returned by a successful sign in. The id token has the username as a claim in the JWT and then that JWT is [decoded](https://aws.amazon.com/premiumsupport/knowledge-center/decode-verify-cognito-json-token/) by the web service to grab the username and make any subsequent DB calls. The web service can trust this is the user since it was authorized by API Gateway (if one were to change the payload of the JWT the signature would change and thus be invalid).
+
+I do not allow federated sign in since it really is confusing to do when mixing with cognito accounts (e.g. someone could federate using bob@gmail.com and that would make a new entry in the user pool alongside a cognito account that used bob@gmail.com). There would be ways of doing this but it would tightly couple my data storage to cognito and I don't want to do that.
+
