@@ -2,9 +2,10 @@ The service is a pretty basic REST API. All routes require a POST with json enco
 
 Here are some wikis for the code overview of the API.
 
+* [Controllers and Managers](https://github.com/joshrap67/LiteWeight_WebService/wiki/Controllers-and-Managers)
+
 * [Dependency Injection](https://github.com/joshrap67/LiteWeight_WebService/wiki/DependencyInjection)
 
-* [Controllers/Managers](https://github.com/joshrap67/LiteWeight_WebService/wiki/ControllersManagers)
 
 Below is a picture of the general architecture of the API.
 
