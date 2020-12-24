@@ -6,19 +6,14 @@ Any parentheticals are used for clarification of the key.
   "exercises": {
     (exercise name) string: {
       "focuses": [
-	...
         string
-	...
       ],
       "videoUrl": string
     },
   },
   "routine": {
-    ..........
     (week) string: {
-      .....
       (day) string: {
-	...
         (sort value) string: {
 		"details": string,
 		"exerciseName": string,
@@ -26,11 +21,8 @@ Any parentheticals are used for clarification of the key.
 		"sets": int,
 		"weight": double
 	},
-	...
       },
-      .....
     },
-    ..........
   },
   "sharedWorkoutId": string,		**************** PRIMARY KEY ****************
   "workoutName": string
