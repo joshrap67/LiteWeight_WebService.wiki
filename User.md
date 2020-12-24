@@ -34,10 +34,10 @@ Any parentheticals are used for clarification of the key.
   "friendRequests": {
 	...
 	(username) string: {
-      "icon": string,
-      "seen": bool,
-      "timeStamp": string
-    },
+              "icon": string,
+              "seen": bool,
+              "timeStamp": string
+            },
 	...
   },
   "friends": {
