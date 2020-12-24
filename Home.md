@@ -2,6 +2,6 @@ This web service is intended to be used with the mobile application [LiteWeight]
 
 * [AWS Services](https://github.com/joshrap67/LiteWeight_WebService/wiki/Aws)
 
-* [Google Services](https://github.com/joshrap67/LiteWeight_WebService/wiki/GoogleServices)
+* [Google Services](https://github.com/joshrap67/LiteWeight_WebService/wiki/Google-Services)
 
 * [Architecture Overview](https://github.com/joshrap67/LiteWeight_WebService/wiki/Architecture)
