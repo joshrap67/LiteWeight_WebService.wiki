@@ -4,13 +4,10 @@ Any parentheticals are used for clarification of the key.
 ```
 {
   "blocked": {
-	...
 	(username) string : string,
-	...
   },
   "currentWorkout": (id) string,
   "exercises": {
-	.........
     (id) string: {
       "defaultDetails": string,
       "defaultReps": int,
@@ -18,35 +15,26 @@ Any parentheticals are used for clarification of the key.
       "defaultWeight": double,
       "exerciseName": string,
       "focuses": [
-	    ...
         string,
-	    ...
       ],
       "videoUrl": string,
       "workouts": {
-	    ...
         (id) string: (name) string,
-	    ...
       }
     },
-	.........
   },
   "friendRequests": {
-	...
 	(username) string: {
               "icon": string,
               "seen": bool,
               "timeStamp": string
             },
-	...
   },
   "friends": {
-	...
 	(username) string: {
               "confirmed": bool,
               "icon": string
             },
-	...
   },
   "icon": string,
   "preferences": {
@@ -58,7 +46,6 @@ Any parentheticals are used for clarification of the key.
   "premiumToken": (nullable) string,
   "pushEndpointArn": string,
   "receivedWorkouts": {
-	...
 	(id) string: {
               "dateSent": string,
               "icon": string,
@@ -68,7 +55,6 @@ Any parentheticals are used for clarification of the key.
               "totalDays": int,
               "workoutName": string
             },
-	...
   },
   "username": string,     **************** PRIMARY KEY ****************
   "workouts": {
