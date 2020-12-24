@@ -6,4 +6,4 @@ e.g.
 Injector.getInjector(metrics).inject(this);
 ```
 
-The managers get their dependencies via their constructor.
+The managers get their dependencies via their constructors.
