@@ -8,11 +8,8 @@ Any parentheticals are used for clarification of the key.
   "currentWeek": int,
   "mostFrequentFocus": string,
   "routine": {
-    ..........
     (week) string: {
-      .....
       (day) string: {
-	...
         (sort value) string: {
 		"completed": bool,
 		"details": string,
@@ -21,11 +18,8 @@ Any parentheticals are used for clarification of the key.
 		"sets": int,
 		"weight": double
 	},
-	...
       },
-      .....
     },
-    ..........
   },
   "workoutId": string,		**************** PRIMARY KEY ****************
   "workoutName": string
