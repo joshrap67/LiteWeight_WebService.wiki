@@ -6,7 +6,7 @@ Here are some wikis for the code overview of the API.
 
 * [Database Schemas](https://github.com/joshrap67/LiteWeight_WebService/wiki/Database-Schemas)
 
-* [Dependency Injection](https://github.com/joshrap67/LiteWeight_WebService/wiki/DependencyInjection)
+* [Dependency Injection](https://github.com/joshrap67/LiteWeight_WebService/wiki/Dependency-Injection)
 
 
 Below is a picture of the general architecture of the API.
