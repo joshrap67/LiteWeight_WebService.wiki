@@ -4,6 +4,8 @@ Here are some wikis for the code overview of the API.
 
 * [Controllers and Managers](https://github.com/joshrap67/LiteWeight_WebService/wiki/Controllers-and-Managers)
 
+* [Database Schemas](https://github.com/joshrap67/LiteWeight_WebService/wiki/Database-Schemas)
+
 * [Dependency Injection](https://github.com/joshrap67/LiteWeight_WebService/wiki/DependencyInjection)
 
 
