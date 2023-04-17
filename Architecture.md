@@ -9,6 +9,6 @@ Here are some wikis for the code overview of the API.
 * [Dependency Injection](https://github.com/joshrap67/LiteWeight_WebService/wiki/Dependency-Injection)
 
 
-Below is a picture of the general architecture of the API.
+Below is a picture of the general architecture of the app (frontend included).
 
-![Architecture)](https://user-images.githubusercontent.com/36081235/103046460-575abb00-4556-11eb-9056-42d5f4a49d3f.png)
+![image](https://user-images.githubusercontent.com/36081235/232551113-3091e683-f3f9-43f5-a4cc-32332a3f5ae1.png)
